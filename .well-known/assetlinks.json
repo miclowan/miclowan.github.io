@@ -1,1 +1,12 @@
-
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.miclowan.fazan",
+      "sha256_cert_fingerprints": [
+        "7A:CB:74:62:B1:CA:D5:0D:A3:1A:05:54:EF:C7:FC:D5:55:DD:90:84:66:54:DA:A2:7F:5E:1E:E7:B8:F1:48:C9"
+      ]
+    }
+  }
+]
