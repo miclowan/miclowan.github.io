@@ -5,7 +5,8 @@
       "namespace": "android_app",
       "package_name": "com.miclowan.fazan",
       "sha256_cert_fingerprints": [
-        "7A:CB:74:62:B1:CA:D5:0D:A3:1A:05:54:EF:C7:FC:D5:55:DD:90:84:66:54:DA:A2:7F:5E:1E:E7:B8:F1:48:C9"
+        "7A:CB:74:62:B1:CA:D5:0D:A3:1A:05:54:EF:C7:FC:D5:55:DD:90:84:66:54:DA:A2:7F:5E:1E:E7:B8:F1:48:C9",
+        "AC:35:DF:01:B4:33:AE:77:FF:76:28:1C:B1:03:0C:BC:C5:66:A5:92:CE:B8:A0:A0:25:61:88:3F:C1:CA:72:A8"
       ]
     }
   }
